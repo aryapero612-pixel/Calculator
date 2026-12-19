@@ -1,1 +1,1 @@
-Loneliness AI Chatting v3.2.1 (APK + AAB)
+Loneliness AI Chatting v3.2.2 (APK + AAB)
